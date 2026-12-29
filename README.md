@@ -41,13 +41,13 @@ This project uses speech recognition and text-to-speech (TTS) to provide a hands
 1. Create a virtual environment:
 
    ```bash
-   conda create -n jarvis python=3.11 -y
+   conda create -n sumo python=3.11 -y
    ```
 
 2. Activate virtual environment:
 
    ```bash
-   conda activate jarvis
+   conda activate sumo
    ```
 
 3. Install required packages:
@@ -59,7 +59,7 @@ This project uses speech recognition and text-to-speech (TTS) to provide a hands
 4. Run the JARVIS script:
 
    ```bash
-   python jarvis.py
+   python sumo.py
    ```
 
 
